@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "38320611210",
+    "project_id": "taskmanagement-4d4a1",
+    "storage_bucket": "taskmanagement-4d4a1.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:38320611210:android:5ac956a399ef4f8e23b273",
+        "android_client_info": {
+          "package_name": "com.taskmanagementapp"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAhdbUBRtaakkIyEXoPf2L8N7BGkTdTenQ"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
