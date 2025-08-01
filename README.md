@@ -4,7 +4,6 @@ A powerful Task Management App built with **React Native**, featuring:
 
 - 🔐 Firebase Authentication
 - 🌐 Online Sync with Firebase Firestore
-- 📴 Offline-first data using Realm
 - 🔔 Push Notifications for upcoming tasks
 - 📱 Android Emulator compatible
 
@@ -14,7 +13,6 @@ A powerful Task Management App built with **React Native**, featuring:
 
 - User Signup/Login (Firebase Auth)
 - Create, edit, and delete tasks
-- Offline task storage using Realm
 - Automatic sync to Firestore when online
 - Push notifications for due tasks
 - Form validation with Formik + Yup
@@ -25,7 +23,6 @@ A powerful Task Management App built with **React Native**, featuring:
 
 - React Native
 - Firebase (Auth, Firestore, FCM)
-- Realm for local storage
 - Formik + Yup (form validation)
 - React Navigation
 - react-native-vector-icons
